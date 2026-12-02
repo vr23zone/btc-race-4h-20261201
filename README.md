@@ -1,5 +1,11 @@
 # TwinEngine — cbBTC 1-minute bar trader
 
+Entry for the make.fun bounty [BTC scalp race on 1-minute bars](https://make.fun/bounty/btc-race-4h-20261201-1000).
+
+[![BTC scalp race](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Rank](https://make.fun/badge/btc-race-4h-20261201-1000/vr23zone/btc-race-4h-20261201/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![Reward](https://make.fun/badge/btc-race-4h-20261201-1000/vr23zone/btc-race-4h-20261201/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+
 A paper-trading bot for the `agent-fun/bars-replay/v1` harness: it trades
 Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain bars with
 1,000 USDC of paper money. Long only, one position at a time, standard
